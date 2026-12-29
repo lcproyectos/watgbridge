@@ -1,0 +1,33 @@
+telegram:
+  bot_token: "PEGA_AQUI_EL_TOKEN_DE_BOTFATHER"
+  sudo_users_id:
+    - PEGA_AQUI_TU_ID_NUMERICO
+  owner_id: PEGA_AQUI_TU_ID_NUMERICO
+  target_chat_id: -100PEGA_AQUI_EL_ID_DE_TU_GRUPO
+  self_hosted_api:
+    enabled: false
+  skip_video_attachments: false
+  skip_documents: false
+  skip_images: false
+  skip_stickers: false
+  skip_voice_notes: false
+  send_my_messages_from_other_devices: true
+
+whatsapp:
+  login_database:
+    type: sqlite3
+    url: file:wa_session.db?_foreign_keys=on
+  session_name: SuperTelegram
+  tag_all_allowed_groups: []
+  ignore_chats: []
+  status_ignored_chats: []
+  skip_status: true
+  skip_chat_details: false
+  send_revoked_message_updates: true
+  whatsapp_web_version: ""
+
+database:
+  type: sqlite3
+  url: file:watgbridge.db?_foreign_keys=on
+
+time_zone: America/Santiago
