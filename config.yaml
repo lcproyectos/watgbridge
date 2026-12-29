@@ -3,7 +3,7 @@ telegram:
   sudo_users_id:
     - 1176947207
   owner_id: 1176947207
-  target_chat_id: -5937706617_1
+  target_chat_id: -5937706617
   self_hosted_api:
     enabled: false
   skip_video_attachments: false
